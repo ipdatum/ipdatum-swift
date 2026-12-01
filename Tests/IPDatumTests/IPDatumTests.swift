@@ -69,10 +69,7 @@ final class IPDatumTests: XCTestCase {
         let testFile = URL(fileURLWithPath: #filePath)
         MockURLProtocol.fixturesDir = testFile
             .deletingLastPathComponent()
-            .deletingLastPathComponent()
-            .deletingLastPathComponent()
-            .deletingLastPathComponent()
-            .appendingPathComponent("fixtures")
+            .appendingPathComponent("Fixtures")
 
         let cfg = URLSessionConfiguration.ephemeral
         cfg.protocolClasses = [MockURLProtocol.self]
